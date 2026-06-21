@@ -1,4 +1,6 @@
-## Задание 1 —  (`task1-k8s/`)
+Пинчук Константин Константинович M4106
+
+
 
 Развёртывание `exam-web` в namespace `exam-k8s`: Namespace, ConfigMap с `index.html`,
 Deployment (2 реплики, probes, resources, монтирование HTML из ConfigMap) и
